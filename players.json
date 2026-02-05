@@ -1,0 +1,52 @@
+[
+  { "name": "Jamal Musiala", "position": "MF", "team": "Bayern Munich", "marketValue": 28, "points": 31, "startChance": 0.75, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/t_cms-1x1-seo/v1627302821/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/jamal_musiala.png" },
+  { "name": "Michael Olise", "position": "MF", "team": "Bayern Munich", "marketValue": 59, "points": 249, "startChance": 0.9, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/t_cms-16x9-seo/v1726228393/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/michael-olise.png" },
+  { "name": "Harry Kane", "position": "ST", "team": "Bayern Munich", "marketValue": 65, "points": 219, "startChance": 0.9, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/ar_1:1,c_fill,g_custom,w_768/v1691827799/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/harry-kane.png" },
+  { "name": "Luis Díaz", "position": "ST", "team": "Bayern Munich", "marketValue": 52, "points": 193, "startChance": 0.9, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/t_cms-1x1-seo/v1753859302/cms/public/images/fcbayern-com/players/spielerportraits/teaser/luis-diaz.png" },
+  { "name": "Aleksandar Pavlovic", "position": "MF", "team": "Bayern Munich", "marketValue": 30, "points": 123, "startChance": 0.75, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/ar_1:1,c_fill,g_custom,w_768/v1698928615/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/aleksandar-pavlovic.png" },
+  { "name": "Karim Adeyemi", "position": "ST", "team": "Borussia Dortmund", "marketValue": 20, "points": 72, "startChance": 0.45, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250127347.webp" },
+  { "name": "Serhou Guirassy", "position": "ST", "team": "Borussia Dortmund", "marketValue": 39, "points": 101, "startChance": 0.9, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250080553.webp" },
+  { "name": "Joshua Kimmich", "position": "MF", "team": "Bayern Munich", "marketValue": 57, "points": 182, "startChance": 0.9, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/t_cms-4x3-seo/v1656614911/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/joshua_kimmich.png" },
+  { "name": "Felix Nmecha", "position": "MF", "team": "Borussia Dortmund", "marketValue": 26, "points": 101, "startChance": 0.8, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250112224.webp" },
+  { "name": "Nico Schlotterbeck", "position": "DEF", "team": "Borussia Dortmund", "marketValue": 34, "points": 151, "startChance": 0.85, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250134856.webp" },
+  { "name": "Hugo Larsson", "position": "MF", "team": "Eintracht Frankfurt", "marketValue": 7, "points": 49, "startChance": 0.8, "image": "https://media.eintracht.de/image/upload/ar_1:1,c_fill,dpr_3.0,f_auto,g_xy_center,q_60,w_500,x_w_mul_0.5,y_h_mul_0/larsson_hero-7ec9.png" },
+  { "name": "Edmond Tapsoba", "position": "DEF", "team": "Bayer 04 Leverkusen", "marketValue": 22, "points": 141, "startChance": 0.85, "image": "https://b04-ep-media-prod.azureedge.net/pickerimages/Tapsoba_S2526_5512_808802_M.png" },
+  { "name": "Exequiel Palacios", "position": "MF", "team": "Bayer 04 Leverkusen", "marketValue": 7.5, "points": 34, "startChance": 0.45, "image": "https://b04-ep-media-prod.azureedge.net/pickerimages/Palacios_S2526_12111_808794_M.png" },
+  { "name": "Manuel Neuer", "position": "TW", "team": "Bayern Munich", "marketValue": 13.5, "points": 101, "startChance": 0.9, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/97923.webp" },
+
+  { "name": "Raphaël Guerreiro", "position": "DEF", "team": "Bayern Munich", "marketValue": 8, "points": 112, "startChance": 0.15, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250066156.webp" },
+  { "name": "Alphonso Davies", "position": "DEF", "team": "Bayern Munich", "marketValue": 22, "points": 57, "startChance": 0.6, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250128120.webp" },
+  { "name": "Hiroki Ito", "position": "DEF", "team": "Bayern Munich", "marketValue": 12.5, "points": 111, "startChance": 0.4, "image": "https://img.fcbayern.com/image/upload/f_auto/q_auto/t_cms-1x1-seo/v1718361788/cms/public/images/fcbayern-com/players/spielerportraits/ganzkoerper/hiroki-ito.png" },
+
+  { "name": "Gregor Kobel", "position": "TW", "team": "Borussia Dortmund", "marketValue": 18, "points": 102, "startChance": 0.9, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250069832.webp" },
+  { "name": "Yuito Suzuki", "position": "MF", "team": "SC Freiburg", "marketValue": 13, "points": 71, "startChance": 0.8, "image": "https://assets.bundesliga.com/player/dfl-obj-j01tov-dfl-clu-00000a-dfl-sea-0001k9-body.png" },
+  { "name": "Waldemar Anton", "position": "DEF", "team": "Borussia Dortmund", "marketValue": 30, "points": 136, "startChance": 0.8, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250101238.webp" },
+
+  { "name": "Noah Atubolu", "position": "TW", "team": "SC Freiburg", "marketValue": 15, "points": 95, "startChance": 0.85, "image": "https://assets.bundesliga.com/player/dfl-obj-002g6c-dfl-clu-00000a-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Philipp Lienhart", "position": "DEF", "team": "SC Freiburg", "marketValue": 4, "points": 71, "startChance": 0.0, "image": "https://assets.bundesliga.com/player/dfl-obj-0027wp-dfl-clu-00000a-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Maximilian Eggestein", "position": "MF", "team": "SC Freiburg", "marketValue": 16, "points": 87, "startChance": 0.8, "image": "https://assets.bundesliga.com/player/dfl-obj-00258b-dfl-clu-00000a-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+
+  { "name": "Aleix Garcia", "position": "MF", "team": "Bayer 04 Leverkusen", "marketValue": 31, "points": 140, "startChance": 0.9, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250065301.webp" },
+  { "name": "Jarell Quansah", "position": "DEF", "team": "Bayer 04 Leverkusen", "marketValue": 19, "points": 92, "startChance": 0.75, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250128391.webp" },
+  { "name": "Alejandro Grimaldo", "position": "MF", "team": "Bayer 04 Leverkusen", "marketValue": 42, "points": 163, "startChance": 0.8, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250042422.webp" },
+
+  { "name": "Deniz Undav", "position": "ST", "team": "VfB Stuttgart", "marketValue": 31, "points": 128, "startChance": 0.85, "image": "https://img.uefa.com/imgml/TP/players/2014/2025/cutoff/250194673.webp" },
+  { "name": "Atakan Karazor", "position": "MF", "team": "VfB Stuttgart", "marketValue": 12, "points": 70, "startChance": 0.8, "image": "https://assets.bundesliga.com/player/dfl-obj-0027sd-dfl-clu-00000d-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Serge Gnabry", "position": "MF", "team": "Bayern Munich", "marketValue": 32, "points": 146, "startChance": 0.45, "image": "https://img.uefa.com/imgml/TP/players/1/2026/cutoff/250041770.webp" },
+
+  { "name": "David Raum", "position": "DEF", "team": "RB Leipzig", "marketValue": 35, "points": 143, "startChance": 0.85, "image": "https://img.rbleipzig.com/f_auto/live/c9da906eba62514446c38c1d8998d5574ffeb015/david-raum-rb-leipzig.png" },
+  { "name": "Castello Lukeba", "position": "DEF", "team": "RB Leipzig", "marketValue": 22, "points": 114, "startChance": 0.1, "image": "https://img.rbleipzig.com/f_auto/live/df460cc7b405b447ba577c751022b4ea63c63cce/castello-lukeba-rb-leipzig.png" },
+  { "name": "Romulo", "position": "ST", "team": "RB Leipzig", "marketValue": 26, "points": 101, "startChance": 0.9, "image": "https://img.rbleipzig.com/f_auto/live/8bf4e22d8697188a12d1e249f0d240a7ed11c839/romulo-cardoso-rb-leipzig.png" },
+
+  { "name": "Daniel Batz", "position": "TW", "team": "1. FSV Mainz 05", "marketValue": 9, "points": 105, "startChance": 0.9, "image": "https://assets.bundesliga.com/player/dfl-obj-0000qs-dfl-clu-000006-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Stefan Bell", "position": "DEF", "team": "1. FSV Mainz 05", "marketValue": 9, "points": 73, "startChance": 0.85, "image": "https://assets.bundesliga.com/player/dfl-obj-00001r-dfl-clu-000006-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Nadiem Amiri", "position": "MF", "team": "1. FSV Mainz 05", "marketValue": 29, "points": 125, "startChance": 0.8, "image": "https://assets.bundesliga.com/player/dfl-obj-0002li-dfl-clu-000006-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+
+  { "name": "Marco Friedl", "position": "DEF", "team": "SV Werder Bremen", "marketValue": 15, "points": 89, "startChance": 0.85, "image": "https://a.storyblok.com/f/314264/1080x1350/453bff90ce/marco_friedl_header.png" },
+  { "name": "Jens Stage", "position": "MF", "team": "SV Werder Bremen", "marketValue": 25, "points": 101, "startChance": 0.8, "image": "https://assets.bundesliga.com/player/dfl-obj-j01c07-dfl-clu-00000e-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Samuel Mbangula", "position": "ST", "team": "SV Werder Bremen", "marketValue": 9, "points": 67, "startChance": 0.75, "image": "https://a.storyblok.com/f/314264/1080x1350/3850938ee0/samuel_mbangula_header.png" },
+
+  { "name": "Christopher Trimmel", "position": "DEF", "team": "1. FC Union Berlin", "marketValue": 4, "points": 55, "startChance": 0.2, "image": "https://assets.bundesliga.com/player/dfl-obj-0002fx-dfl-clu-00000v-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Rani Khedira", "position": "MF", "team": "1. FC Union Berlin", "marketValue": 8, "points": 70, "startChance": 0.8, "image": "https://assets.bundesliga.com/player/dfl-obj-0001ea-dfl-clu-00000v-dfl-sea-0001k9-body.png?crop=10,0,75,80&fit=256,256" },
+  { "name": "Woo‑yeong Jeong", "position": "MF", "team": "1. FC Union Berlin", "marketValue": 3.5, "points": 30, "startChance": 0.4, "image": "https://assets.bundesliga.com/player/dfl-obj-002fvr-dfl-clu-00000v-dfl-sea-0001k9.png" }
+]

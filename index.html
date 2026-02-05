@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Kickbase Rückrunde 2025/26</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #0b3d0b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    background-image: url('https://cdn.pixabay.com/photo/2017/02/10/15/07/football-2059308_960_720.png');
+    background-size: 150px;
+    background-repeat: repeat;
+    background-position: center;
+  }
+
+  h1 {
+    color: #f9d342;
+    text-shadow: 2px 2px 4px #000;
+  }
+
+  button {
+    padding: 12px 24px;
+    margin: 8px;
+    background: #1abc9c;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #16a085;
+  }
+
+  input[type=number] {
+    padding: 8px;
+    width: 120px;
+    border-radius: 4px;
+    border: none;
+    text-align: center;
+  }
+
+  .player {
+    display: inline-block;
+    width: 220px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.4);
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+  }
+
+  .player:hover {
+    transform: scale(1.05);
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .player img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 8px;
+    border: 2px solid #f9d342;
+  }
+
+  h2 {
+    color: #f9d342;
+    text-shadow: 1px 1px 2px #000;
+  }
+
+  .error {
+    color: #ff4c4c;
+    font-weight: bold;
+    margin: 20px;
+  }
+</style>
+</head>
+<body>
+
+<h1>⚽ Bundesliga Rückrunde 2025/26 Berater</h1>
+<div id="step"></div>
+<div id="actions"></div>
+<div id="results"></div>
+
+<script>
+let players = [];
+let budget = 0;
+
+// Daten laden
+fetch("players.json")
+ .then(res => {
+   if (!res.ok) throw new Error("JSON konnte nicht geladen werden");
+   return res.json();
+ })
+ .then(data => {
+    players = data;
+    askBudget();
+ })
+ .catch(err => {
+    document.getElementById("results").innerHTML = `<div class="error">Fehler: ${err.message}</div>`;
+    document.getElementById("step").innerText = "";
+    document.getElementById("actions").innerHTML = "";
+});
+
+// 1️⃣ Budget abfragen
+function askBudget() {
+  document.getElementById("step").innerText = "Wie hoch ist dein Budget (in Mio)?";
+  document.getElementById("actions").innerHTML = `
+    <input type="number" id="budg" placeholder="z.B. 100">
+    <button id="budgetBtn">OK</button>
+  `;
+  document.getElementById("results").innerHTML = "";
+
+  document.getElementById("budgetBtn").onclick = function() {
+    budget = parseFloat(document.getElementById("budg").value) || 0;
+    if(budget <= 0) {
+      alert("Bitte ein gültiges Budget eingeben!");
+      return;
+    }
+    askGoal();
+  };
+}
+
+// 2️⃣ Priorität abfragen
+function askGoal() {
+  document.getElementById("step").innerText = "Was willst du priorisieren?";
+  document.getElementById("actions").innerHTML = `
+    <button onclick="showRecommendations('points')">Sichere Punkte</button>
+    <button onclick="showRecommendations('value')">Hoher Marktwert</button>
+    <button onclick="showRecommendations('balance')">Balance Score</button>
+  `;
+  document.getElementById("results").innerHTML = "";
+}
+
+// 3️⃣ Empfehlungen anzeigen
+function showRecommendations(goal){
+  let filtered = players.filter(p => p.marketValue <= budget);
+
+  if(goal === 'points'){
+    filtered.sort((a,b) => b.points - a.points);
+  } else if(goal === 'value'){
+    filtered.sort((a,b) => b.marketValue - a.marketValue);
+  } else {
+    filtered.sort((a,b) => (b.points + b.startChance*100) - (a.points + a.startChance*100));
+  }
+
+  let top5 = filtered.slice(0,5);
+
+  document.getElementById("results").innerHTML = `<h2>Top Empfehlungen</h2>`;
+  if(top5.length === 0){
+    document.getElementById("results").innerHTML += `<div class="error">Keine Spieler innerhalb des Budgets gefunden!</div>`;
+  }
+
+  top5.forEach(p => {
+    document.getElementById("results").innerHTML += `
+      <div class="player">
+        <img src="${p.image}" alt="${p.name}">
+        <strong>${p.name}</strong> (${p.team})<br>
+        Position: ${p.position}<br>
+        Marktwert: ${p.marketValue} Mio<br>
+        Punkte: ${p.points}<br>
+        Startelf-Chance: ${(p.startChance*100).toFixed(0)}%
+      </div>
+    `;
+  });
+
+  document.getElementById("actions").innerHTML = `
+    <button onclick="askBudget()">Neu starten</button>
+  `;
+}
+</script>
+
+</body>
+</html>
